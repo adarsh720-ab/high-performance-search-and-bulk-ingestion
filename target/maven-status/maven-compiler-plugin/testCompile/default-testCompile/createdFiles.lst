@@ -1,0 +1,3 @@
+com\optimization\ElasticsearchOptimizationApplicationTests.class
+com\optimization\service\impl\BulkOrderImportServiceImplTest.class
+com\optimization\service\impl\BulkOrderImportServiceImplTest$FakeJdbcTemplate.class
